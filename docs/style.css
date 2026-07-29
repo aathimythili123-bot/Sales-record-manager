@@ -1,0 +1,10 @@
+:root{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;}
+body{padding:24px;display:flex;justify-content:center}
+main{max-width:880px;width:100%}
+label{display:block;margin-bottom:8px}
+input#nums{width:100%;padding:8px;margin-bottom:8px;font-size:16px}
+.row{display:flex;gap:8px;margin-bottom:12px}
+button{padding:8px 12px;font-size:14px}
+section#output{background:#f8f9fb;border:1px solid #e6e9ee;padding:12px;border-radius:6px}
+pre#results{white-space:pre-wrap;word-break:break-word;max-height:360px;overflow:auto}
+footer{margin-top:12px;color:#666}
