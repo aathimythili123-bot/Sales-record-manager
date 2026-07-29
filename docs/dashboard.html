@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Sales Records — Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1>Sales Record Dashboard</h1>
+      <div id="userArea"></div>
+    </header>
+    <main class="dashboard">
+      <section class="panel" id="controls">
+        <h2>Controls</h2>
+        <label>Customer<input id="fCustomer" /></label>
+        <label>Product<input id="fProduct" /></label>
+        <label>Date<input id="fDate" type="date" /></label>
+        <div class="row">
+          <button id="addBtn">Add record</button>
+          <button id="importCsv">Import CSV</button>
+          <button id="exportCsv">Export CSV</button>
+          <button id="logout">Logout</button>
+        </div>
+      </section>
+
+      <section class="panel" id="list">
+        <h2>Records</h2>
+        <table id="recordsTable"><thead><tr><th>Date</th><th>Customer</th><th>Product</th><th>Amount</th><th></th></tr></thead><tbody></tbody></table>
+      </section>
+
+      <section class="panel" id="charts">
+        <h2>Analytics</h2>
+        <canvas id="salesChart" height="120"></canvas>
+      </section>
+    </main>
+
+    <input id="csvFile" type="file" accept="text/csv" style="display:none" />
+    <dialog id="recordDialog">
+      <form id="recordForm">
+        <label>Date<input id="rDate" type="date" required /></label>
+        <label>Customer<input id="rCustomer" required /></label>
+        <label>Product<input id="rProduct" required /></label>
+        <label>Amount<input id="rAmount" type="number" step="0.01" required /></label>
+        <div class="row"><button type="submit">Save</button><button type="button" id="cancel">Cancel</button></div>
+      </form>
+    </dialog>
+
+    <script src="dashboard.js"></script>
+  </body>
+</html>

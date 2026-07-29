@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Sales Records — Login</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Sales Record Manager — Login</h1>
+      <form id="loginForm">
+        <label>Username<input id="username" required /></label>
+        <label>Password<input id="password" type="password" required /></label>
+        <div class="row">
+          <button type="submit">Sign in</button>
+        </div>
+      </form>
+      <p>Use any credentials; this demo uses localStorage for a mock session.</p>
+    </main>
+
+    <script>
+      const form = document.getElementById('loginForm');
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const username = document.getElementById('username').value.trim();
+        if (!username) return alert('Enter username');
+        localStorage.setItem('srm_user', JSON.stringify({ username }));
+        location.href = 'dashboard.html';
+      });
+    </script>
+  </body>
+</html>
