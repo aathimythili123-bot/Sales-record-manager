@@ -1,0 +1,9 @@
+services:
+  - type: static
+    name: sales-record-manager-demo
+    repo: https://github.com/aathimythili123-bot/Sales-record-manager
+    branch: render-deploy
+    env: static
+    buildCommand: echo "no build"
+    publishPath: docs
+    plan: free
